@@ -1,0 +1,9 @@
+export const DEFAULT_PORT = 3000;
+export const STATUS_POLL_INTERVAL = 15_000;
+export const SCREENSHOT_POLL_INTERVAL = 60_000;
+export const SCREENSHOT_CACHE_TTL = 30_000;
+export const DISCOVERY_TIMEOUT = 5_000;
+export const ECP_TIMEOUT = 5_000;
+export const MAX_CONCURRENT_SCREENSHOTS = 3;
+export const OFFLINE_THRESHOLD = 3; // consecutive failures before marking offline
+export const POLL_BATCH_SIZE = 10;

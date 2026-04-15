@@ -1,0 +1,24 @@
+{
+  "name": "roku-manager",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "packages/server",
+    "packages/cli",
+    "packages/web"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "concurrently -n server,web -c blue,green \"npm run dev -w @roku-manager/server\" \"npm run dev -w @roku-manager/web\"",
+    "dev:server": "npm run dev -w @roku-manager/server",
+    "dev:web": "npm run dev -w @roku-manager/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
